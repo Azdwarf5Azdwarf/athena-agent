@@ -21,6 +21,12 @@ Nyligen sagt till oss: de kan inte ta emot fåglar just nu, på grund av trycket
 - Över 2 300 fåglar omhändertagna under 2026. Jan Westin, ordförande: pengarna som är kvar räcker till fåglarna de redan har inne.
 - GP-rullen dagen före sade över 2 000, och att bidragen sjunkit med 75 procent. Båda står. Vi har inte räknat om.
 
+### fagelcentralen.se, läst 8 december 2026
+
+Swish 123 25 35 912 (märk "Fågelcentralen") och Bankgiro 740-8198 står kvar, oförändrade. Telefon 0733-105773, alla dagar 10–12 och 13–16. I sidfoten står också "(0733105779)", ett skrivfel hos dem. Vi använder 0733-105773. Startsidan säger inget om intagsstopp i dag. Det bevisar inte att stoppet är över.
+
+- [ ] Gäller "kan inte ta emot fåglar just nu" fortfarande? Fråga Fågelcentralen på deras telefontid innan sidan och SMS:et visas, annars stryk meningen.
+
 ## Att ge, verifierat 20 november 2026
 
 Hämtat från deras egen sida [fagelcentralen.se/stod-oss](https://fagelcentralen.se/stod-oss/) och sidfoten på [fagelcentralen.se](https://fagelcentralen.se/).
