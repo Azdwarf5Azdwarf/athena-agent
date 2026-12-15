@@ -38,6 +38,10 @@ Sedan storylinen:
 >
 > Athena har hittat sin uggla igen.
 
+Sist, under allt:
+
+> Athena är ett oberoende index. Vi är inte knutna till någon av organisationerna här. Vi respekterar deras arbete, och därför byggde vi det här. Gåvor går direkt till deras egna konton, aldrig via oss.
+
 ## Sidan, uppifrån
 
 ### 1. Fågelcentralens landning
@@ -70,7 +74,7 @@ Ett märke, ingen karta: `Här.` På ståndet är ordet platsen man står på. I
 
 > Ring. Athena svarar.
 
-Numret, när det finns, står här. Tills dess har raden inga siffror. Fågelcentralens akuttelefon står inte här.
+Numret, när det finns, står här. Tills dess har raden inga siffror.
 
 > Efter samtalet tar entiteten vid. Tratten är Fågelcentralens Swish.
 
@@ -87,6 +91,12 @@ Tre rader, sedan stopp. Hela listan är `docs/raddning.md`. Sidan trycker inte p
 
 > Athena har hittat sin uggla igen.
 
+### 5. Inte knutna
+
+Längst ner, alltid synlig. Orden är Dennis, 15 december 2026: vi är ett index, inte anslutna, vi respekterar deras jobb.
+
+> Athena är ett oberoende index. Vi är inte knutna till någon av organisationerna här. Vi respekterar deras arbete, och därför byggde vi det här. Gåvor går direkt till deras egna konton, aldrig via oss.
+
 ## På glaset
 
 Plattan låses till sidan, öppnad på Fågelcentralens landning. Ljusstyrkan uppe. En laminerad A4 med samma QR när solen tar skärmen. A4:an säger samma mening och samma nummer. Den lägger inte till en berättelse. NFC på bössan öppnar samma adress.
@@ -96,6 +106,7 @@ Plattan låses till sidan, öppnad på Fågelcentralens landning. Ljusstyrkan up
 - En sida. Först Fågelcentralens landning och deras Swish. Sedan Athenas storyline, att man ringer, tre rader om hitta en fågel, slutraden.
 - Numret i ringen är hennes nummer, när det finns.
 - En tratt till Fågelcentralens Swish. Vi rör inte pengarna.
+- Ett oberoende index. Inte knutna till någon av organisationerna på sidan.
 
 ## Vad sidan inte är
 
@@ -112,6 +123,7 @@ Plattan låses till sidan, öppnad på Fågelcentralens landning. Ljusstyrkan up
 - [x] Om gåvan pekar på Fågelcentralens egna sätt att ta emot: ja, tratten är deras Swish (2026-11-20)
 - [x] Fågelcentralens Swish-nummer verifierat mot fagelcentralen.se/stod-oss, 20 november 2026: 123 25 35 912, märk `Fågelcentralen`. Bankgiro 740-8198
 - [x] Bössan larpar. Mynten sitter i. NFC öppnar den här sidan, först deras landning, sedan storylinen. Vi tar inte emot pengar (2026-11-20, bössan)
+- [x] Rad om att vi inte är knutna till organisationerna, längst ner på sidan (2026-12-15)
 - [ ] Bilden av entiteten på tröjan och hoodien. Ingen bild ligger i `media/2026-11-20/` än
 - [ ] Repo `poi-frontend-athena` finns inte på GitHub än. Texten väntar här
 
