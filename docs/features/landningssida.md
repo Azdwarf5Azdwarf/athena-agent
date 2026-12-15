@@ -16,7 +16,7 @@ Inget byggs.
 
 Först, landningen:
 
-> Fågelcentralen kan inte ta emot fåglar just nu. Trycket är för högt. De är inte den här sidan. De svarar i telefon, på sina tider.
+> Fågelcentralen öppnade igen 25 november 2026. Ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln. De är inte den här sidan. De svarar i telefon, på sina tider.
 >
 > Swish går till Fågelcentralen.
 >
@@ -44,7 +44,7 @@ Sedan storylinen:
 
 Det första som syns efter trycket.
 
-> Fågelcentralen kan inte ta emot fåglar just nu. Trycket är för högt. De är inte den här sidan. De svarar i telefon, på sina tider.
+> Fågelcentralen öppnade igen 25 november 2026. Ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln. De är inte den här sidan. De svarar i telefon, på sina tider.
 
 > Swish går till Fågelcentralen.
 
@@ -78,7 +78,7 @@ Numret, när det finns, står här. Tills dess har raden inga siffror. Fågelcen
 
 Tre rader, sedan stopp. Hela listan är `docs/raddning.md`. Sidan trycker inte privata rehabiliterares mobilnummer.
 
-- Fågelcentralen, 0733-105773, varje dag 10–12 och 13–16. De tar inte emot en fågel just nu. Det här är deras telefon, inte Athenas.
+- Fågelcentralen, 0733-105773, varje dag 10–12 och 13–16. Ring innan du kommer med fågeln. Det här är deras telefon, inte Athenas.
 - Svenska Djurambulansen, 0771-999 112. Transport i Västra Götaland, med Kungsbacka, och i Stockholms län. Inte en rehabilitering.
 - Annat län: [kfv-riks.se/Kontakt](https://kfv-riks.se/Kontakt).
 - Död örn, falk, glada, kärrhök, fiskgjuse eller någon av de stora ugglorna som är statens vilt: polisen 114 14. Inte ståndet.
