@@ -10,6 +10,8 @@ Förebild: poi-backend #7, samtalet som skickar en länk medan rösten pratar. O
 
 Hon ska vara svensk volontär och hjälpa fåglar i Sverige. Fågelcentralen har nyligen sagt att de inte kan ta emot fåglar, på grund av trycket. Hon har en landningssida, hon svarar i telefon, och poi-humans samlar gåvor till dem som en tratt efter att någon har talat med henne. Vi möter Athena igen utanför kyrkan i Uddevalla. Hon är skadad. Athena har hittat sin uggla igen.
 
+Senare, 15 december 2026: intagsstoppet är över. Fågelcentralen öppnade igen onsdagen 25 november 2026 (SVT, 23 november). Se `docs/fagelcentralen.md`.
+
 Senare samma dag: vi rör inte pengar. "Samlar gåvor" är tratten till deras Swish. Vi larpar entiteten. Se `docs/features/swish-bossor.md`.
 
 ## Samtalet, steg för steg
@@ -17,7 +19,7 @@ Senare samma dag: vi rör inte pengar. "Samlar gåvor" är tratten till deras Sw
 1. Någon ringer. Rösten svarar på svenska.
 2. Hon säger att hon är volontär. Hon säger inte att hon är Fågelcentralen.
 3. Hon frågar vad det är för fågel, och var personen är. Kort.
-4. Hon säger att Fågelcentralen inte kan ta emot just nu. Trycket. Hon hittar inte på en annan väg in till dem.
+4. Hon säger att Fågelcentralen öppnade igen 25 november 2026. Hon säger: ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln. Hon hittar inte på en annan väg in till dem.
 5. Medan hon pratar skickas ett SMS med länken till landningssidan. Samma grepp som #7: småord under tiden länken går. Länken är sidan, inte en karta och inte en verkstad.
 6. Hon lovar inte att fågeln blir mottagen.
 7. Efter samtalet tar poi-humans vid. De larpar entiteten och pekar på sidan. Sidan trattar in i Fågelcentralens Swish. De rör inte pengar. Se `docs/features/tratten.md`.
