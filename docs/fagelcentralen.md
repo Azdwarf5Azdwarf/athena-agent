@@ -10,9 +10,12 @@
 
 En av Sveriges storsta rehabiliteringsverksamheter for vilda faglar. Stora flygvoljarer for alla arter. Tar emot over 1000 faglar per ar — skadade eller sjuka. Helt beroende av gavor och bidrag.
 
-## Läget (2026-11-20)
+## Läget (2026-12-15)
 
-Nyligen sagt till oss: de kan inte ta emot fåglar just nu, på grund av trycket. Athena är inte dem. Hon säger det i telefon och på sidan. Tratten efter ett samtal är deras Swish. Vi rör inte pengarna. Plan: `docs/features/athena-igen.md`.
+Intagsstoppet är över. SVT 23 november 2026: Fågelcentralen öppnade igen onsdagen 25 november, efter cirka 1,5 miljoner kr i gåvor på en vecka. Jan Westin, ordförande: pengarna räcker ungefär ett halvår, flera har blivit månadsgivare och företag har hört av sig om sponsring. Athena säger inte längre "kan inte ta emot fåglar just nu". Hon säger: ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln. Athena är fortfarande inte dem, och tratten är fortfarande deras Swish. Vi rör inte pengarna. Plan: `docs/features/athena-igen.md`.
+
+- **Länk:** https://www.svt.se/nyheter/lokalt/vast/fagelcentralen-oppnar-igen-fick-in-over-en-miljon-pa-en-vecka
+- [x] Gäller "kan inte ta emot fåglar just nu" fortfarande? Nej, öppet igen sedan 25 november 2026 (SVT). Meningen stryks från sidan och SMS:et.
 
 ### SVT Nyheter, läst 20 november 2026
 
@@ -23,9 +26,7 @@ Nyligen sagt till oss: de kan inte ta emot fåglar just nu, på grund av trycket
 
 ### fagelcentralen.se, läst 8 december 2026
 
-Swish 123 25 35 912 (märk "Fågelcentralen") och Bankgiro 740-8198 står kvar, oförändrade. Telefon 0733-105773, alla dagar 10–12 och 13–16. I sidfoten står också "(0733105779)", ett skrivfel hos dem. Vi använder 0733-105773. Startsidan säger inget om intagsstopp i dag. Det bevisar inte att stoppet är över.
-
-- [ ] Gäller "kan inte ta emot fåglar just nu" fortfarande? Fråga Fågelcentralen på deras telefontid innan sidan och SMS:et visas, annars stryk meningen.
+Swish 123 25 35 912 (märk "Fågelcentralen") och Bankgiro 740-8198 står kvar, oförändrade. Telefon 0733-105773, alla dagar 10–12 och 13–16. I sidfoten står också "(0733105779)", ett skrivfel hos dem. Vi använder 0733-105773. Startsidan säger inget om intagsstopp i dag.
 
 ## Att ge, verifierat 20 november 2026
 
@@ -51,6 +52,11 @@ De tar också gåvor via kort på sin sida, Facebook-insamling, Sponsorhuset, ka
 - Enligt Jan Westin har bidragen sjunkit med 75 procent under året, samtidigt som de tagit emot fler fåglar än någonsin.
 - Bara i år över 2 000 fåglar.
 - I kommentarerna efterfrågas en insamlingssida. En kommentar anger Swish 123 25 35 912. Numret stämdes 20 november 2026 mot fagelcentralen.se/stod-oss. Det är deras.
+
+### SVT Nyheter, 23 november 2026
+
+- **Länk:** https://www.svt.se/nyheter/lokalt/vast/fagelcentralen-oppnar-igen-fick-in-over-en-miljon-pa-en-vecka
+- Fågelcentralen öppnar igen på onsdag efter omkring 1,5 miljoner kr i donationer på en vecka. Pengarna räcker ungefär ett halvår.
 
 ## Noterbart
 
