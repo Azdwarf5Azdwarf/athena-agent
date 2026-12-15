@@ -34,7 +34,7 @@ poi-humans är inget fjärde repo. Det är människorna som tar vid efter samtal
 
 ## Fågelcentralen
 
-Nyligen: de kan inte ta emot fåglar, på grund av trycket. Antecknat i `docs/fagelcentralen.md`.
+Intagsstoppet är över. Fågelcentralen öppnade igen onsdagen 25 november 2026, efter cirka 1,5 miljoner kr i gåvor på en vecka (SVT, 23 november). Athena säger: ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln. Antecknat i `docs/fagelcentralen.md`.
 
 Athena är inte Fågelcentralen. Hon säger det. De svarar inte på mejl eller i sociala medier, bara i telefon, och bara på sina tider.
 
