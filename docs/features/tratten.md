@@ -18,7 +18,7 @@ Tratten börjar efter det sagda. Före samtalet visas ingen Swish. Swishnumret s
 
 Avsändaren är fortfarande `poi-[placeholder]`, som i poi-crm #3. Platshållaren för den här nischen är Athena, inte ett bolag.
 
-> Athena. Fågelcentralen tar inte emot fåglar just nu, trycket är för högt. Sidan: {länk}
+> Athena. Fågelcentralen öppnade igen 25 november 2026. Ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln. Sidan: {länk}
 
 Inget swishnummer i texten. Inget "ge nu".
 
