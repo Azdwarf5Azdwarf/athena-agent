@@ -14,12 +14,12 @@ Athena är inte någon av dem. Hon lovar inte att en fågel blir mottagen.
 
 ## Västra Götaland
 
-Förstahanden för en fågel i Uddevalla är Fågelcentralen. De tar inte emot just nu.
+Förstahanden för en fågel i Uddevalla är Fågelcentralen. De öppnade igen 25 november 2026 — ring 0733-105773 (10–12, 13–16, alla dagar) innan du kommer med fågeln.
 
 | Vem | Vad | Kontakt | Läget 20 november 2026 |
 | --- | --- | --- | --- |
-| Fågelcentralen | Alla vilda fåglar. Gård mellan Göteborg och Kungälv, Tullare Hög 50, 442 90 Kungälv. | 0733-105773, varje dag 10–12 och 13–16. Inte mejl, inte sociala medier. [fagelcentralen.se](https://fagelcentralen.se/) | Intag stoppat. Se `docs/fagelcentralen.md`. |
-| Svenska Djurambulansen | Transport, inte rehabilitering. Västra Götaland med Kungsbacka, och Stockholms län. | 0771-999 112, dygnet runt. Larm ringas, mejlas inte. [svenskadjurambulansen.se](https://www.svenskadjurambulansen.se/) | Kör. Hämtar i mån av tid när fågeln redan är säkrad. |
+| Fågelcentralen | Alla vilda fåglar. Gård mellan Göteborg och Kungälv, Tullare Hög 50, 442 90 Kungälv. | 0733-105773, varje dag 10–12 och 13–16. Inte mejl, inte sociala medier. [fagelcentralen.se](https://fagelcentralen.se/) | Öppet igen sedan 25 november 2026 (intagsstoppet från 20 nov är hävt, SVT 23 nov). Se `docs/fagelcentralen.md`. |
+| Svenska Djurambulansen | Transport, inte rehabilitering. Västra Götaland med Kungsbacka, och Stockholms län. | 0771-999 112, dygnet runt. Larm ringas, mejlas inte. [svenskadjurambulansen.se](https://svenskadjurambulansen.se/) | Kör. Hämtar i mån av tid när fågeln redan är säkrad. |
 | Göteborgs Djurskyddsförening, Mölnlycke | Listad av KFV-Riks för fredade fågelarter. | 031-88 88 81 | Deras lista, inte kontrollerad med föreningen i dag. |
 | Dennis Henrysson, Töreboda | Listad av KFV-Riks: alla fåglar, ekorre, igelkott. | SMS 073-805 87 41 | Privat nummer publicerat av KFV. Står inte på landningssidan. |
 
