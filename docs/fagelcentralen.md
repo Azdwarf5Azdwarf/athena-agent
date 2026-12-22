@@ -28,6 +28,13 @@ Intagsstoppet är över. SVT 23 november 2026: Fågelcentralen öppnade igen ons
 
 Swish 123 25 35 912 (märk "Fågelcentralen") och Bankgiro 740-8198 står kvar, oförändrade. Telefon 0733-105773, alla dagar 10–12 och 13–16. I sidfoten står också "(0733105779)", ett skrivfel hos dem. Vi använder 0733-105773. Startsidan säger inget om intagsstopp i dag.
 
+### Kontroll före jul, läst 22 december 2026
+
+- fagelcentralen.se: telefon 0733-105773, 10–12 och 13–16. Inget om intagsstopp eller andra jultider på startsidan.
+- fagelcentralen.se/stod-oss: Swish 123 25 35 912, märk "Fågelcentralen", oförändrat.
+- Svenska Djurambulansens larmblogg 21 december: en mager duva kördes till Fågelcentralen. De tar alltså emot.
+- Svenska Djurambulansen: 0771-999 112, dygnet runt, året om.
+
 ## Att ge, verifierat 20 november 2026
 
 Hämtat från deras egen sida [fagelcentralen.se/stod-oss](https://fagelcentralen.se/stod-oss/) och sidfoten på [fagelcentralen.se](https://fagelcentralen.se/).
