@@ -9,7 +9,7 @@ Athena är inte någon av dem. Hon lovar inte att en fågel blir mottagen.
 - Ring först. Kör inte dit.
 - En unge som ser ensam ut är ofta inte övergiven. Låt den vara om det inte är säkert.
 - Bohusläns ornitologiska förening skriver att ett vilt djur inte får hållas hemma i mer än 48 timmar. Källa: [bohof.com/skadade-faglar](https://bohof.com/skadade-faglar/).
-- Död örn, falk, glada, kärrhök, fiskgjuse, bivråk, eller tornuggla, hökuggla, berguv, fjälluggla, lappuggla, slaguggla: polisen 114 14. Det är statens vilt. Listan: [Naturhistoriska riksmuseet](https://www.nrm.se/natur--och-miljoovervakning/statens-vilt/om-statens-vilt). Ormvråk, sparvhök och duvhök är inte med.
+- Skadad eller död örn, falk, glada, kärrhök, fiskgjuse, bivråk, eller tornuggla, hökuggla, berguv, fjälluggla, lappuggla, slaguggla: polisen 114 14. Det är statens vilt. Anmäl även när fågeln tas om hand. Listan: [Naturhistoriska riksmuseet](https://www.nrm.se/natur--och-miljoovervakning/statens-vilt/om-statens-vilt). Ormvråk, sparvhök och duvhök är inte med.
 - Hittas ingen i länet är det för att det inte finns en överallt. KFV-Riks säger det själva.
 
 ## Västra Götaland

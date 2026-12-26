@@ -97,7 +97,7 @@ Fyra rader, sedan stopp. Hela listan är `docs/raddning.md`. Sidan trycker inte 
 - Fågelcentralen, 0733-105773, varje dag 10–12 och 13–16. Ring innan du kommer med fågeln. Det här är deras telefon, inte Athenas.
 - Svenska Djurambulansen, 0771-999 112, dygnet runt, året om. Transport i Västra Götaland, med Kungsbacka, och i Stockholms län. Inte en rehabilitering.
 - Annat län: [kfv-riks.se/Kontakt](https://kfv-riks.se/Kontakt).
-- Död örn, falk, glada, kärrhök, fiskgjuse eller någon av de stora ugglorna som är statens vilt: polisen 114 14. Inte ståndet.
+- Skadad eller död örn, falk, glada, kärrhök, fiskgjuse, bivråk, berguv, tornuggla, hökuggla, fjälluggla, lappuggla eller slaguggla: polisen 114 14. Det är statens vilt, och det ska anmälas även när fågeln tas om hand. Inte ståndet.
 
 ### 4. Slutraden
 
